@@ -12,7 +12,7 @@
 ---
 
 ## 🚀 About Me
-- 🎓 Third-year **Computer Science Engineering** student (2027 Batch)  
+- 🎓 Final Year **Computer Science Engineering** student (2027 Batch)  
 - 💻 Hands-on experience in **MERN stack & frontend development**  
 - 🧠 Actively solving **DSA problems on LeetCode** (200+ solved)  
 - 🤝 Interested in **Open Source Contributions & Hackathons**  
